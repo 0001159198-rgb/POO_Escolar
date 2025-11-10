@@ -5,7 +5,7 @@ class Aluno {
     private double[] notas;
     private int quantidadeNotas;
     private boolean matriculado;
-    private String matricula; // ← novo atributo
+    private String matricula;
 
     // Construtor
     public Aluno(String nome, int idade, String curso) {
@@ -13,13 +13,13 @@ class Aluno {
         this.idade = idade;
         this.curso = curso;
         this.matriculado = false;
-        this.matricula = gerarMatricula(); // cria uma matrícula automaticamente
+        this.matricula = gerarMatricula();
     }
 
-    // Gera número de matrícula (simples exemplo)
+    // Comando geraa matricula
     private String gerarMatricula() {
-        int numeroAleatorio = (int) (Math.random() * 9000 + 1000); // de 1000 a 9999
-        return "SI" + numeroAleatorio; // Ex: SI1234
+        int numeroAleatorio = (int) (Math.random() * 9000 + 1000);
+        return "SI" + numeroAleatorio;
     }
 
     // Matricular aluno
